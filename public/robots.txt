@@ -1,0 +1,9 @@
+# SkyWill International (스카이윌인터내셔날) - 국외유료직업소개
+User-agent: Yeti
+Allow: /
+
+User-agent: Yeti
+Allow: /
+Allow: /*.js
+Allow: /*.css
+Sitemap: https://skywillinter.netlify.app/sitemap.xml
